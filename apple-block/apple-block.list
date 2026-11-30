@@ -8,8 +8,6 @@
 
 # ── 定位服务 ──────────────────────────────
 DOMAIN-SUFFIX,ls.apple.com,REJECT
-DOMAIN-SUFFIX,ls-apple.com,REJECT
-DOMAIN,iphone-ld.apple.com,REJECT
 DOMAIN,gs-loc.apple.com,REJECT
 DOMAIN,gs-loc-cn.apple.com,REJECT
 
