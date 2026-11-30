@@ -7,9 +7,6 @@
 
 [Rule]
 # 定位服务
-DOMAIN-SUFFIX,ls.apple.com,REJECT
-DOMAIN,gs-loc.apple.com,REJECT
-DOMAIN,gs-loc-cn.apple.com,REJECT
 # 系统更新 / OTA 分发
 DOMAIN,mesu.apple.com,REJECT
 DOMAIN,appldnld.apple.com,REJECT
@@ -32,5 +29,3 @@ DOMAIN,gdmf-ados.apple.com,REJECT
 # 遥测
 DOMAIN,xp.apple.com,REJECT
 # 防 DoH 绕过
-DOMAIN-SUFFIX,doh.dns.apple.com,REJECT
-DOMAIN-SUFFIX,dns.apple.com,REJECT
