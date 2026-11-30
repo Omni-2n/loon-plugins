@@ -36,5 +36,3 @@ DOMAIN,xp.apple.com,REJECT
 # 防 DoH 绕过
 DOMAIN-SUFFIX,doh.dns.apple.com,REJECT
 DOMAIN-SUFFIX,dns.apple.com,REJECT
-
-[MITM]
