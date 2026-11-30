@@ -1,0 +1,38 @@
+#!name=Apple 更新与定位屏蔽
+#!desc=阻断 iOS 系统更新、OTA 资产、PKI 与定位服务查询，用于固定受信任资产版本
+#!system=ios
+#!author=Omni-2n
+#!homepage=https://github.com/Omni-2n/loon-plugins
+#!date=2026-11-30
+
+[Rule]
+# 定位服务
+DOMAIN-SUFFIX,ls.apple.com,REJECT
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
+# 系统更新 / OTA 分发
+DOMAIN,mesu.apple.com,REJECT
+DOMAIN,appldnld.apple.com,REJECT
+DOMAIN,secure-appldnld.apple.com,REJECT
+DOMAIN,oscdn.apple.com,REJECT
+DOMAIN,osrecovery.apple.com,REJECT
+DOMAIN-SUFFIX,updates.cdn-apple.com,REJECT
+DOMAIN-SUFFIX,updates-http.cdn-apple.com,REJECT
+DOMAIN,swcdn.apple.com,REJECT
+DOMAIN,swscan.apple.com,REJECT
+DOMAIN,swdist.apple.com,REJECT
+DOMAIN,swdownload.apple.com,REJECT
+# PKI / 资产签名
+DOMAIN,gsra.apple.com,REJECT
+DOMAIN,skl.apple.com,REJECT
+DOMAIN,wkms-public.apple.com,REJECT
+# 设备管理通道
+DOMAIN,gdmf.apple.com,REJECT
+DOMAIN,gdmf-ados.apple.com,REJECT
+# 遥测
+DOMAIN,xp.apple.com,REJECT
+# 防 DoH 绕过
+DOMAIN-SUFFIX,doh.dns.apple.com,REJECT
+DOMAIN-SUFFIX,dns.apple.com,REJECT
+
+[MITM]
