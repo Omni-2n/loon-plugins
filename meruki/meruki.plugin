@@ -2,7 +2,7 @@
 #!desc = 每日自动签到拿积分；屏蔽开屏广告与首页广告位；自动抓取登录 Cookie。控制台：https://app.meruki.cn/__loon__ （用 Safari 打开，需 Loon 代理已开启）
 #!author = Omni-2n
 #!homepage =
-#!icon =
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/00/d2/a500d2d7-8be6-c418-e1ed-cba7a66de0ac/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg
 #!date = 2026-11-17
 #!openUrl = https://app.meruki.cn/__loon__
 #!loon_version = 3.5.3
